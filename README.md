@@ -32,7 +32,7 @@ The project focuses on developing a deep learning pipeline for image-based class
 🔹Training & Validation
 🔹Performance Evaluation
 
-## 📊 Results & Insights
+# 📊 Results & Insights
 🔹Model successfully learns visual patterns from medical images
 🔹Handles multi-class classification effectively
 🔹Performance depends on:
